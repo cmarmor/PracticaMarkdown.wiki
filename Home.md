@@ -9,30 +9,34 @@
 1. Qué es
 2. Creación
 3. Cómo funciona
-4. Forma de uso
-5. Bibliografía
-6. Comentarios
+4. Bibliografía
 
 
 ---
-# Qué es 
+## Qué es 
 
 El cifrado César, también conocido como cifrado por desplazamiento, código de César o desplazamiento de César, es una de las técnicas de [cifrado](https://es.wikipedia.org/wiki/Cifrado_(criptograf%C3%ADa)) más simples y más usadas. Es un tipo de [cifrado por sustitución](https://es.wikipedia.org/wiki/Cifrado_por_sustituci%C3%B3n) en el que una letra en el texto original es reemplazada por otra letra que se encuentra un número fijo de posiciones más adelante en el [alfabeto](https://es.wikipedia.org/wiki/Alfabeto). Este método debe su nombre a [Julio César](https://es.wikipedia.org/wiki/Julio_C%C3%A9sar), que lo usaba para comunicarse con sus [generales](https://es.wikipedia.org/wiki/General).
 
+<!-- Imagen de Julio César -->
 
 ![image](https://user-images.githubusercontent.com/103997859/169703723-d392e551-c676-441d-b5f8-ae5bd3970ba4.png)
 
  _Julio César_
 
 ---
-# Creación
+## Creación
 
 
 Para crear poder realizar la creación de un programa que pudiese funcionar como el [Cifrado César](https://es.wikipedia.org/wiki/Cifrado_C%C3%A9sar), tuvimos que hacer varios pasos.
+
+<!-- Lista de pasos para realizar el programa -->
+
 - Primero utilizamos una herramienta para poder realizar el programa, en este caso, usamos [Visual Code](https://es.wikipedia.org/wiki/Visual_Studio_Code).  (Si hacéis clic [aquí](https://code.visualstudio.com/), podéis acceder a su página oficial para poder descargarlo.)
 - Después, creamos un nuevo proyecto, en mi caso, un proyecto [Java](https://es.wikipedia.org/wiki/Java_(lenguaje_de_programaci%C3%B3n)).
 - Una vez creamos el proyecto, lo siguiente es crear el código. Personalmente, lo que hice fue crear dos métodos, uno que es el de codificar mensaje, y otro que es el de descodificar.
-    - El código que usé para el método de codificar fue el siguiente:
+     - El código que usé para el método de codificar fue el siguiente:
+
+       <!-- Programa para codificar -->
 
        ~~~
        public static StringBuilder codificar(String mensaje, int clave) {
@@ -61,9 +65,10 @@ Para crear poder realizar la creación de un programa que pudiese funcionar como
     }
 
 
-
+    
     - El código que usé para el método de codificar fue el siguiente:
 
+       <!-- Programa para descodificar -->
 
        ~~~
        public static StringBuilder descodificar(String mensaje2, int clave2) {
@@ -95,8 +100,9 @@ Para crear poder realizar la creación de un programa que pudiese funcionar como
 
 - Finalmente, construí un programa principal basado en un menú para poder escoger entre codificar o descodificar. El programa es el siguiente:
 
-      ~~~
+<!--Programa principal -->
 
+       ~~~
        public static void main(String[] args) throws Exception {
         try (Scanner scanner = new Scanner(System.in)) {
             //Creamos un buelanos para poder usar el while
@@ -153,13 +159,40 @@ Para crear poder realizar la creación de un programa que pudiese funcionar como
 
 
 ---
-# Cómo funciona
+## Cómo funciona
+
+Una vez tenemos el código, lo que hacemos es ejecutarlo, os haré una demostración de como debería de funcionar.
+
+Al ejecutarlo os debería de salir lo siguiente:
+
+![image](https://user-images.githubusercontent.com/103997859/169713065-09ebe5d0-63d5-4ae8-b24a-604460e2cdf5.png)
+
+Ese es el menú que hemos creado anteriormente en nuestro programa principal. Como veis tenemos una primera opción que es la de codificar un mensaje, una segunda opción que sería descodificar un mensaje y la última opción que sería para terminar el programa.
+
+En este ejemplo he decidido codificar la frase "Buenos días"
+
+![image](https://user-images.githubusercontent.com/103997859/169713108-ec896114-a935-4ca0-8709-187c74bcbf9e.png)
+
+Y como veis, el programa os preguntará una clave, yo he puesto 4 y os codificará e mensaje.
+
+Para descodificar el mensaje, solo tenéis que seleccionar la opción 2, introducir el mensaje y la clave.
+
+![image](https://user-images.githubusercontent.com/103997859/169712991-a81d20b5-f967-4bda-82ea-d7536d2a40f0.png)
+
+Y para finalizar el programa solo seleccionáis la opción 3.
+
+![image](https://user-images.githubusercontent.com/103997859/169713024-b9c761ca-bd76-43ba-83d8-262f44f1764b.png)
+
+
 
 ---
-# Forma de uso
+## Bibliografía
 
----
-# Bibliografía
+[Cifrado cesar](https://es.wikipedia.org/wiki/Cifrado_C%C3%A9sar)
 
----
-# Comentarios
+[Julio César](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.biografiasyvidas.com%2Fmonografia%2Fjulio_cesar%2F&psig=AOvVaw0QBJ86-yKD35qo5wWgOIXJ&ust=1653320420828000&source=images&cd=vfe&ved=2ahUKEwjkiKvUuPP3AhWgYPEDHdbjCtAQr4kDegUIARDbAQ)
+
+[Visual Studio Code](https://code.visualstudio.com/)
+
+[Referencia de como usar Markdown](https://markdown.es/sintaxis-markdown/)
+
