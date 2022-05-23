@@ -9,7 +9,8 @@
 1. Qué es
 2. Creación
 3. Cómo funciona
-4. Bibliografía
+4. Ejemplos
+5. Bibliografía
 
 
 ---
@@ -182,6 +183,18 @@ Para descodificar el mensaje, solo tenéis que seleccionar la opción 2, introdu
 Y para finalizar el programa solo seleccionáis la opción 3.
 
 ![image](https://user-images.githubusercontent.com/103997859/169713024-b9c761ca-bd76-43ba-83d8-262f44f1764b.png)
+
+
+---
+## Ejemplos
+
+| Palabra | Clave | Opción | Resultado |
+|---------|-------|--------|-----------|
+|  Casa   |   3   |Codificar|   Fdvd   |
+|Ambulancia|  13  |Codificar|Nyñhxnzoun|
+|Oijpbikpwu|  8   |Descodificar|Habitación|
+|  Robkny |  10   |Descodificar|Cifrado|
+| Oikmsq  |   4   |Descodificar|Legión|
 
 
 
