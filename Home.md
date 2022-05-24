@@ -166,11 +166,15 @@ Una vez tenemos el código, lo que hacemos es ejecutarlo, os haré una demostrac
 
 Al ejecutarlo os debería de salir lo siguiente:
 
+<!-- Imagen captura de pantalla -->
+
 ![image](https://user-images.githubusercontent.com/103997859/169713065-09ebe5d0-63d5-4ae8-b24a-604460e2cdf5.png)
 
 Ese es el menú que hemos creado anteriormente en nuestro programa principal. Como veis tenemos una primera opción que es la de codificar un mensaje, una segunda opción que sería descodificar un mensaje y la última opción que sería para terminar el programa.
 
 En este ejemplo he decidido codificar la frase "Buenos días"
+
+<!-- Imagen captura de pantalla -->
 
 ![image](https://user-images.githubusercontent.com/103997859/169713108-ec896114-a935-4ca0-8709-187c74bcbf9e.png)
 
@@ -178,9 +182,13 @@ Y como veis, el programa os preguntará una clave, yo he puesto 4 y os codificar
 
 Para descodificar el mensaje, solo tenéis que seleccionar la opción 2, introducir el mensaje y la clave.
 
+<!-- Imagen captura de pantalla -->
+
 ![image](https://user-images.githubusercontent.com/103997859/169712991-a81d20b5-f967-4bda-82ea-d7536d2a40f0.png)
 
 Y para finalizar el programa solo seleccionáis la opción 3.
+
+<!-- Imagen captura de pantalla -->
 
 ![image](https://user-images.githubusercontent.com/103997859/169713024-b9c761ca-bd76-43ba-83d8-262f44f1764b.png)
 
@@ -188,12 +196,15 @@ Y para finalizar el programa solo seleccionáis la opción 3.
 ---
 ## Ejemplos
 
+
+Aquí podemos ver algunos ejemplos: 
+
 | Palabra | Clave | Opción | Resultado |
 |---------|-------|--------|-----------|
 |  Casa   |   3   |Codificar|   Fdvd   |
 |Ambulancia|  13  |Codificar|Nyñhxnzoun|
 |Oijpbikpwu|  8   |Descodificar|Habitación|
-|  Robkny |  10   |Descodificar|Cifrado|
+| Robkny  |  10   |Descodificar|Cifrado|
 | Oikmsq  |   4   |Descodificar|Legión|
 
 
