@@ -12,8 +12,8 @@
 1. Qué es
 2. Creación
 3. Cómo funciona
-4. Ejemplos
-5. Bibliografía
+   * Ejemplos
+4. Bibliografía
 
 
 ---
@@ -197,7 +197,7 @@ Y para finalizar el programa solo seleccionáis la opción 3.
 
 
 ---
-## Ejemplos
+### Ejemplos
 
 
 Aquí podemos ver algunos ejemplos: 
